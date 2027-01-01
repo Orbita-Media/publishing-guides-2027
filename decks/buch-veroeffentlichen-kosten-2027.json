@@ -25,16 +25,16 @@
       "title": "Wohin das Geld fließt",
       "items": [
         {
-          "value": "ab 1.000 €",
-          "label": "Lektorat für 60.000 Wörter, ein Durchgang, bis 1.550 €"
+          "value": "1.000 €",
+          "label": "mindestens für das Lektorat von 60.000 Wörtern, höchstens 1.550 €"
         },
         {
-          "value": "ab 390 €",
-          "label": "Korrektorat für 60.000 Wörter, bis 970 €"
+          "value": "390 €",
+          "label": "mindestens für das Korrektorat, höchstens 970 €"
         },
         {
-          "value": "ab 149 €",
-          "label": "Coverdesign bei BoD, bis 349 €"
+          "value": "149 €",
+          "label": "für ein Coverdesign bei BoD, als Premium 349 €"
         },
         {
           "value": "0 €",
