@@ -104,7 +104,7 @@ def md(text: str) -> str:
     """Escape, then allow **bold** and [label](https://url)."""
     out = html.escape(text or "", quote=False)
     out = BOLD.sub(r"<strong>\1</strong>", out)
-    return INLINE_LINK.sub(lambda m: f'<a href="{m.group(2)}">{m.group(1)}</a>', out)
+    return INLINE_LINK.sub(lambda m: f'<a href="{html.escape(html.unescape(m.group(2)))}">{m.group(1)}</a>', out)
 
 
 def plain(text: str) -> str:
