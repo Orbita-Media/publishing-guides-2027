@@ -1,0 +1,330 @@
+{
+  "slug": "how-much-does-it-cost-to-self-publish-a-book-2027",
+  "lang": "en",
+  "brand": "bookfairy",
+  "alternate": "buch-veroeffentlichen-kosten-2027",
+  "title": "How much does it cost to self-publish a book in 2027?",
+  "short_title": "Self-publishing costs 2027",
+  "seo_title": "How Much Does It Cost to Self-Publish a Book in 2027? (16 Slides)",
+  "description": "Uploading is free. Hiring a copy edit, a proofread and a cover for an 80,000-word novel costs about $4,700 to $5,800. Every line item with its source.",
+  "keyword": "how much does it cost to self-publish a book 2027",
+  "published": "2027-01-01",
+  "updated": "2027-01-01",
+  "about": "[Bookfairy](https://getbookfairy.com/?utm_source=github&utm_medium=deck&utm_campaign=self-publishing-costs-2027) is a toolbox for self-publishers by Orbita Media GmbH, a book publisher in Hamburg: editing, cover, typesetting, EPUB and book description, each tool on its own and without a subscription.",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "Guide for authors · 2027",
+      "title": "How much does it cost to self-publish a book in 2027?",
+      "answer": "Uploading to Amazon KDP, IngramSpark or Apple Books is **free**. The costs come before that: hiring a copy edit, a proofread and a cover for an 80,000-word novel adds up to about **$4,700 to $5,800**, including formatting, ISBNs and a proof copy."
+    },
+    {
+      "type": "stats",
+      "kicker": "At a glance",
+      "title": "Where the money goes",
+      "items": [
+        {
+          "value": "$2,160",
+          "label": "copy edit for 80,000 words, Reedsy average"
+        },
+        {
+          "value": "$1,600",
+          "label": "proofread for 80,000 words, Reedsy average"
+        },
+        {
+          "value": "$930",
+          "label": "median price of a professional cover on Reedsy"
+        },
+        {
+          "value": "$0",
+          "label": "to upload the finished book to Amazon KDP"
+        }
+      ],
+      "note": "Market prices as of November 2026. Sources on the last slide."
+    },
+    {
+      "type": "points",
+      "kicker": "Editing",
+      "title": "Editing is the biggest line item",
+      "lead": "Reedsy's 2026 averages for a book of 80,000 words.",
+      "items": [
+        {
+          "h": "Developmental editing · $2,880",
+          "t": "Structure, plot and argument. Optional, and only useful while you are still willing to rewrite."
+        },
+        {
+          "h": "Copy editing · $2,160",
+          "t": "Language, logic and consistency, sentence by sentence. Strongly recommended."
+        },
+        {
+          "h": "Proofreading · $1,600",
+          "t": "The last check for typos after everything else is done. Strongly recommended."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "Cover",
+      "title": "What a book cover costs",
+      "lead": "Half of the cover projects on Reedsy cost between $630 and $1,200.",
+      "items": [
+        {
+          "h": "Ebook only",
+          "t": "You need the front cover as an image file, nothing else."
+        },
+        {
+          "h": "Paperback",
+          "t": "You need the full wrap: front, spine and back in one print-ready PDF."
+        },
+        {
+          "h": "Spine width",
+          "t": "It depends on page count and paper, so finish the typesetting first and then order the wrap."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "Formatting",
+      "title": "Three ways to format your book",
+      "items": [
+        {
+          "h": "Free tools",
+          "t": "Reedsy Studio costs nothing. You pay with your time and a learning curve."
+        },
+        {
+          "h": "Layout software",
+          "t": "Atticus costs $147 once. Vellum costs $249.99 for print and ebook and runs on Mac only."
+        },
+        {
+          "h": "Hire a formatter",
+          "t": "About $800 on average on Reedsy; half of specialist layouts cost $475 to $1,275."
+        }
+      ]
+    },
+    {
+      "type": "stats",
+      "kicker": "ISBN",
+      "title": "What an ISBN costs in the US",
+      "items": [
+        {
+          "value": "$0",
+          "label": "from Amazon KDP, valid on KDP only"
+        },
+        {
+          "value": "$125",
+          "label": "one ISBN from Bowker"
+        },
+        {
+          "value": "$295",
+          "label": "ten ISBNs from Bowker"
+        },
+        {
+          "value": "$575",
+          "label": "one hundred ISBNs from Bowker"
+        }
+      ],
+      "note": "Every print edition needs its own ISBN. A Kindle ebook needs none."
+    },
+    {
+      "type": "points",
+      "kicker": "Printing",
+      "title": "You do not pay for printing up front",
+      "lead": "With print on demand, the printing cost is deducted from each sale.",
+      "items": [
+        {
+          "h": "Up to 110 pages · $2.30",
+          "t": "Black-ink paperback in a regular trim size on Amazon.com."
+        },
+        {
+          "h": "Above 110 pages",
+          "t": "$1.00 plus $0.012 per page. A book of 300 pages costs $4.60 to print."
+        },
+        {
+          "h": "Proof copy",
+          "t": "You pay the printing cost plus shipping. Order one before you approve the book."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "Platforms",
+      "title": "What the platforms charge",
+      "items": [
+        {
+          "h": "Amazon KDP",
+          "t": "Free to upload, for ebook, paperback and hardcover."
+        },
+        {
+          "h": "IngramSpark",
+          "t": "Free to create an account and set up a new book."
+        },
+        {
+          "h": "Apple Books",
+          "t": "Free, with no file delivery fees."
+        },
+        {
+          "h": "Draft2Digital",
+          "t": "$20 activation for new accounts, plus $12 a year if you net less than $100."
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "kicker": "Worked example",
+      "title": "An 80,000-word novel, about 300 pages",
+      "left": {
+        "h": "Hired at market prices",
+        "items": [
+          "Copy edit and proofread: $3,760",
+          "Cover with spine: $930",
+          "Formatting and EPUB: $0 to $800",
+          "ISBNs: $0 to $295, proof copy: $4.60 plus shipping"
+        ]
+      },
+      "right": {
+        "h": "With Bookfairy's software",
+        "items": [
+          "Editing with final proofread: $118.80",
+          "Cover with spine: $12",
+          "Print PDF and EPUB: $26.40",
+          "ISBNs: $0 to $295, proof copy: $4.60 plus shipping"
+        ]
+      }
+    },
+    {
+      "type": "statement",
+      "kicker": "The difference",
+      "title": "Why the two columns are so far apart",
+      "text": "The left column pays people for weeks of work. The right column pays for software that marks every change and leaves the decision to you.",
+      "source": "Bookfairy, comparison of the worked example"
+    },
+    {
+      "type": "checklist",
+      "kicker": "Save here",
+      "title": "Where you can save without hurting the book",
+      "items": [
+        "Use the free KDP ISBN if you only sell on Amazon",
+        "Edit only once the content is final",
+        "Write your keywords and categories yourself",
+        "Create the ISBN barcode with a free generator",
+        "Calculate the printing cost before you set the price",
+        "Start with marketing that costs nothing"
+      ]
+    },
+    {
+      "type": "checklist",
+      "kicker": "Do not save here",
+      "title": "Where saving gets expensive later",
+      "items": [
+        "Skipping the edit: errors end up in your reviews",
+        "Approving the book without a proof copy",
+        "Guessing the spine width",
+        "Buying single ISBNs when you plan several editions"
+      ]
+    },
+    {
+      "type": "steps",
+      "kicker": "Your budget",
+      "title": "Work out your own budget in five steps",
+      "items": [
+        {
+          "h": "Count your words",
+          "t": "Editing is priced by length, so this number decides most of the budget."
+        },
+        {
+          "h": "Choose the editions",
+          "t": "Ebook only, or paperback too? Print adds the wrap cover and the ISBN."
+        },
+        {
+          "h": "Decide what you do yourself",
+          "t": "Formatting and keywords are realistic. Your own typos are easy to miss, so get a second pair of eyes."
+        },
+        {
+          "h": "Get previews and quotes",
+          "t": "Judge the work on your own chapter before you pay."
+        },
+        {
+          "h": "Add one proof copy",
+          "t": "You pay the printing cost plus shipping."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "kicker": "FAQ",
+      "title": "Questions authors ask about costs",
+      "items": [
+        {
+          "q": "Can I publish a book for free?",
+          "a": "Yes. Uploading to Amazon KDP is free, and so is its ISBN. If you edit, design and format the book yourself, you only pay for a proof copy."
+        },
+        {
+          "q": "What is the most expensive part?",
+          "a": "Editing. A copy edit and a proofread for 80,000 words cost about $3,760 at Reedsy's 2026 averages."
+        },
+        {
+          "q": "Do I need to register the copyright?",
+          "a": "No, registration is optional. At the U.S. Copyright Office it costs $45 or $65 online."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "kicker": "Next step",
+      "title": "See it on your own book first",
+      "lead": "The first 3,000 words edited, five cover drafts and the first 10 pages typeset are free. You only pay for the tools you still need.",
+      "button": {
+        "label": "Try Bookfairy for free",
+        "url": "https://getbookfairy.com/?utm_source=github&utm_medium=deck&utm_campaign=self-publishing-costs-2027"
+      },
+      "links": [
+        {
+          "label": "Self-publishing costs, the full guide",
+          "url": "https://getbookfairy.com/guides/self-publishing-costs?utm_source=github&utm_medium=deck&utm_campaign=self-publishing-costs-2027"
+        },
+        {
+          "label": "Book editing",
+          "url": "https://getbookfairy.com/tools/book-editing?utm_source=github&utm_medium=deck&utm_campaign=self-publishing-costs-2027"
+        },
+        {
+          "label": "Book cover design",
+          "url": "https://getbookfairy.com/tools/book-cover-design?utm_source=github&utm_medium=deck&utm_campaign=self-publishing-costs-2027"
+        },
+        {
+          "label": "KDP printing cost calculator",
+          "url": "https://getbookfairy.com/free-tools/kdp-printing-cost-calculator?utm_source=github&utm_medium=deck&utm_campaign=self-publishing-costs-2027"
+        }
+      ]
+    },
+    {
+      "type": "sources",
+      "title": "Sources",
+      "items": [
+        {
+          "label": "Bookfairy: Self-publishing costs in 2027, with all prices",
+          "url": "https://getbookfairy.com/guides/self-publishing-costs?utm_source=github&utm_medium=deck&utm_campaign=self-publishing-costs-2027"
+        },
+        {
+          "label": "Bookfairy: Pricing",
+          "url": "https://getbookfairy.com/pricing?utm_source=github&utm_medium=deck&utm_campaign=self-publishing-costs-2027"
+        },
+        {
+          "label": "Reedsy: How much does it cost to publish a book in 2026?",
+          "url": "https://reedsy.com/blog/cost-to-self-publish-a-book/"
+        },
+        {
+          "label": "Bowker: ISBN prices",
+          "url": "https://www.myidentifiers.com/isbn/main"
+        },
+        {
+          "label": "Amazon KDP: printing costs",
+          "url": "https://kdp.amazon.com/en_US/help/topic/G201834340"
+        },
+        {
+          "label": "U.S. Copyright Office: fees",
+          "url": "https://www.copyright.gov/about/fees.html"
+        }
+      ]
+    }
+  ]
+}

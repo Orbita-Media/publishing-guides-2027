@@ -1,0 +1,331 @@
+{
+  "slug": "buch-veroeffentlichen-kosten-2027",
+  "lang": "de",
+  "brand": "bookfairy",
+  "alternate": "how-much-does-it-cost-to-self-publish-a-book-2027",
+  "title": "Was kostet es, 2027 ein Buch zu veröffentlichen?",
+  "short_title": "Buch veröffentlichen: Kosten 2027",
+  "seo_title": "Buch veröffentlichen: Kosten 2027 im Überblick (16 Folien)",
+  "description": "Ein Roman mit 60.000 Wörtern kostet mit Lektorat, Korrektorat, Cover, ISBN und Probedruck rund 1.550 bis 2.960 Euro. Alle Posten einzeln, mit Quellen.",
+  "keyword": "buch veröffentlichen kosten 2027",
+  "published": "2027-01-01",
+  "updated": "2027-01-01",
+  "site": "https://getbookfairy.com/de/",
+  "about": "[Bookfairy](https://getbookfairy.com/de/?utm_source=github&utm_medium=deck&utm_campaign=buch-veroeffentlichen-kosten-2027) ist der Werkzeugkasten für Selfpublisher von der Orbita Media GmbH, einem Buchverlag in Hamburg: Lektorat, Cover, Buchsatz, EPUB und Klappentext, jedes Werkzeug einzeln und ohne Abo.",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "Ratgeber für Autorinnen und Autoren · 2027",
+      "title": "Was kostet es, 2027 ein Buch zu veröffentlichen?",
+      "answer": "Das Hochladen bei Amazon KDP ist **kostenlos**. Die Kosten entstehen davor: Lektorat, Korrektorat, Cover, ISBN und Probeexemplare kosten für einen Roman mit 60.000 Wörtern rund **1.550 bis 2.960 Euro**, den Buchsatz noch nicht eingerechnet."
+    },
+    {
+      "type": "stats",
+      "kicker": "Auf einen Blick",
+      "title": "Wohin das Geld fließt",
+      "items": [
+        {
+          "value": "ab 1.000 €",
+          "label": "Lektorat für 60.000 Wörter, ein Durchgang, bis 1.550 €"
+        },
+        {
+          "value": "ab 390 €",
+          "label": "Korrektorat für 60.000 Wörter, bis 970 €"
+        },
+        {
+          "value": "ab 149 €",
+          "label": "Coverdesign bei BoD, bis 349 €"
+        },
+        {
+          "value": "0 €",
+          "label": "Hochladen bei Amazon KDP"
+        }
+      ],
+      "note": "Marktpreise, Stand November 2026. Quellen auf der letzten Folie."
+    },
+    {
+      "type": "points",
+      "kicker": "Lektorat",
+      "title": "Das Lektorat ist der größte Posten",
+      "lead": "Anbieter rechnen nach Normseiten ab. Ein Roman mit 60.000 Wörtern hat rund 205 davon.",
+      "items": [
+        {
+          "h": "Lektorat · 4,90 bis 7,57 €",
+          "t": "Je Normseite für einen Durchgang: Stil, Logik und Sprache. Dringend empfohlen."
+        },
+        {
+          "h": "Korrektorat · 1,90 bis 4,71 €",
+          "t": "Je Normseite: Rechtschreibung, Grammatik und Zeichensetzung, wenn der Text fertig ist."
+        },
+        {
+          "h": "Lektorat in zwei Durchgängen · bis 9,46 €",
+          "t": "Je Normseite für beide zusammen. Lohnt sich, wenn du nach dem ersten Durchgang viel umschreibst."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "Cover",
+      "title": "Was ein Buchcover kostet",
+      "lead": "Bei BoD 149 oder 349 Euro. Zum Vergleich: Auf dem internationalen Marktplatz Reedsy liegt der Median bei 930 US-Dollar.",
+      "items": [
+        {
+          "h": "Nur E-Book",
+          "t": "Du brauchst die Vorderseite als Bilddatei, mehr nicht."
+        },
+        {
+          "h": "Taschenbuch",
+          "t": "Du brauchst den ganzen Umschlag: Vorderseite, Rücken und Rückseite in einer Druck-PDF."
+        },
+        {
+          "h": "Buchrücken",
+          "t": "Seine Breite hängt von Seitenzahl und Papier ab. Setze deshalb zuerst das Buch."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "Buchsatz",
+      "title": "Drei Wege zum fertigen Satz",
+      "items": [
+        {
+          "h": "Gratis-Werkzeuge",
+          "t": "Reedsy Studio kostet nichts. Du zahlst mit Zeit und Einarbeitung."
+        },
+        {
+          "h": "Layoutprogramme",
+          "t": "Atticus kostet einmalig 147 US-Dollar, Vellum 249,99 US-Dollar und läuft nur auf dem Mac."
+        },
+        {
+          "h": "Dienstleister",
+          "t": "Für aufwendigen Satz nennt Reedsy 475 bis 1.275 US-Dollar für die Hälfte der Aufträge."
+        }
+      ]
+    },
+    {
+      "type": "stats",
+      "kicker": "ISBN",
+      "title": "Was eine ISBN in Deutschland kostet",
+      "items": [
+        {
+          "value": "0 €",
+          "label": "bei Amazon KDP, gilt nur dort"
+        },
+        {
+          "value": "70 €",
+          "label": "Einzel-ISBN bei der MVB, zzgl. MwSt."
+        },
+        {
+          "value": "225 €",
+          "label": "zehn ISBN bei der MVB, zzgl. MwSt."
+        },
+        {
+          "value": "300 €",
+          "label": "hundert ISBN bei der MVB, zzgl. MwSt."
+        }
+      ],
+      "note": "Jede gedruckte Ausgabe braucht eine eigene ISBN. Ein E-Book bei KDP braucht keine."
+    },
+    {
+      "type": "points",
+      "kicker": "Druck",
+      "title": "Den Druck zahlst du nicht vorab",
+      "lead": "Bei Print on Demand wird der Druckpreis von jedem Verkauf abgezogen.",
+      "items": [
+        {
+          "h": "Bis 110 Seiten · 2,05 €",
+          "t": "Schwarzweiß-Taschenbuch im Standardformat bei Amazon.de."
+        },
+        {
+          "h": "Über 110 Seiten",
+          "t": "0,75 Euro plus 0,012 Euro je Seite. Ein Buch mit 240 Seiten kostet 3,63 Euro."
+        },
+        {
+          "h": "Pflichtexemplare",
+          "t": "Zwei gedruckte Exemplare gehen an die Deutsche Nationalbibliothek, oft eines an die Landesbibliothek."
+        }
+      ]
+    },
+    {
+      "type": "points",
+      "kicker": "Plattformen",
+      "title": "Was die Plattformen verlangen",
+      "items": [
+        {
+          "h": "Amazon KDP",
+          "t": "Kostenlos für E-Book, Taschenbuch und Hardcover."
+        },
+        {
+          "h": "Tolino Media",
+          "t": "E-Book kostenlos, Print einmalig 18,90 Euro je Buchprojekt."
+        },
+        {
+          "h": "BoD",
+          "t": "Pakete für 0, 39, 299 oder 699 Euro, jeweils mit ISBN."
+        },
+        {
+          "h": "Apple Books",
+          "t": "Kostenlos."
+        }
+      ]
+    },
+    {
+      "type": "split",
+      "kicker": "Rechenbeispiel",
+      "title": "Ein Roman mit 60.000 Wörtern, rund 240 Seiten",
+      "left": {
+        "h": "Klassisch beauftragt",
+        "items": [
+          "Lektorat und Korrektorat: 1.394 bis 2.518 €",
+          "Cover bei BoD: 149 bis 349 €",
+          "Satz und EPUB: selbst oder mit Programm",
+          "ISBN: 0 bis 83,30 €, Druck von drei Exemplaren: 10,89 € plus Versand"
+        ]
+      },
+      "right": {
+        "h": "Mit der Software von Bookfairy",
+        "items": [
+          "Lektorat mit Schlusskorrektur: 69 €",
+          "Cover mit Rücken: 10 €",
+          "Druck-PDF und EPUB: 22 €",
+          "ISBN: 0 bis 83,30 €, Druck von drei Exemplaren: 10,89 € plus Versand"
+        ]
+      }
+    },
+    {
+      "type": "statement",
+      "kicker": "Der Unterschied",
+      "title": "Warum beide Spalten so weit auseinanderliegen",
+      "text": "Links bezahlst du Menschen für Wochen an Arbeit. Rechts bezahlst du Software, die jede Änderung markiert und dir die Entscheidung überlässt.",
+      "source": "Bookfairy, Vergleich zum Rechenbeispiel"
+    },
+    {
+      "type": "checklist",
+      "kicker": "Hier sparen",
+      "title": "Wo du sparen kannst, ohne dass das Buch leidet",
+      "items": [
+        "Kostenlose ISBN nutzen, wenn du nur bei Amazon verkaufst",
+        "Erst lektorieren lassen, wenn der Inhalt steht",
+        "Keywords und Kategorien selbst heraussuchen",
+        "Den ISBN-Strichcode kostenlos erzeugen",
+        "Druckkosten berechnen, bevor du den Preis festlegst",
+        "Mit Marketing beginnen, das nichts kostet"
+      ]
+    },
+    {
+      "type": "checklist",
+      "kicker": "Hier nicht sparen",
+      "title": "Wo Sparen später teuer wird",
+      "items": [
+        "Kein Lektorat: Fehler stehen später in den Rezensionen",
+        "Freigabe ohne gedrucktes Probeexemplar",
+        "Breite des Buchrückens schätzen",
+        "Einzelne ISBN kaufen, obwohl mehrere Ausgaben geplant sind"
+      ]
+    },
+    {
+      "type": "steps",
+      "kicker": "Dein Budget",
+      "title": "In fünf Schritten zu deinem Budget",
+      "items": [
+        {
+          "h": "Wörter zählen",
+          "t": "Das Lektorat wird nach Länge berechnet. Diese Zahl bestimmt den größten Teil."
+        },
+        {
+          "h": "Ausgaben festlegen",
+          "t": "Nur E-Book oder auch Taschenbuch? Für den Druck kommen Umschlag und ISBN dazu."
+        },
+        {
+          "h": "Eigenleistung klären",
+          "t": "Satz und Keywords sind machbar. Eigene Tippfehler überliest man leicht, hier hilft ein zweiter Blick."
+        },
+        {
+          "h": "Vorschauen ansehen",
+          "t": "Beurteile die Arbeit an deinem eigenen Kapitel, bevor du zahlst."
+        },
+        {
+          "h": "Probeexemplar einplanen",
+          "t": "Du zahlst den Druckpreis plus Versand."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "kicker": "Häufige Fragen",
+      "title": "Was Autorinnen und Autoren zu den Kosten fragen",
+      "items": [
+        {
+          "q": "Kann ich ein Buch kostenlos veröffentlichen?",
+          "a": "Ja. Hochladen und ISBN sind bei Amazon KDP kostenlos. Machst du Lektorat, Cover und Satz selbst, zahlst du nur die gedruckten Exemplare."
+        },
+        {
+          "q": "Was ist der größte Kostenpunkt?",
+          "a": "Das Lektorat: für 60.000 Wörter rund 1.000 bis 1.550 Euro, oft plus Korrektorat für 390 bis 970 Euro."
+        },
+        {
+          "q": "Brauche ich einen VLB-Eintrag?",
+          "a": "Nur für den Buchhandel. Das Schnupperangebot der MVB kostet im ersten Jahr 69 Euro zuzüglich Mehrwertsteuer."
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "kicker": "Nächster Schritt",
+      "title": "Sieh es dir zuerst an deinem eigenen Buch an",
+      "lead": "Die ersten 3.000 Wörter im Lektorat, fünf Coverentwürfe und die ersten 10 Seiten im Satz sind kostenlos. Danach zahlst du nur, was dir noch fehlt.",
+      "button": {
+        "label": "Bookfairy kostenlos ausprobieren",
+        "url": "https://getbookfairy.com/de/?utm_source=github&utm_medium=deck&utm_campaign=buch-veroeffentlichen-kosten-2027"
+      },
+      "links": [
+        {
+          "label": "Alle Kosten im ausführlichen Ratgeber",
+          "url": "https://getbookfairy.com/de/ratgeber/buch-veroeffentlichen-kosten?utm_source=github&utm_medium=deck&utm_campaign=buch-veroeffentlichen-kosten-2027"
+        },
+        {
+          "label": "Lektorat",
+          "url": "https://getbookfairy.com/de/werkzeuge/lektorat?utm_source=github&utm_medium=deck&utm_campaign=buch-veroeffentlichen-kosten-2027"
+        },
+        {
+          "label": "Buchcover erstellen",
+          "url": "https://getbookfairy.com/de/werkzeuge/buchcover-erstellen?utm_source=github&utm_medium=deck&utm_campaign=buch-veroeffentlichen-kosten-2027"
+        },
+        {
+          "label": "Druckkosten-Rechner",
+          "url": "https://getbookfairy.com/de/gratis-tools/druckkosten-rechner?utm_source=github&utm_medium=deck&utm_campaign=buch-veroeffentlichen-kosten-2027"
+        }
+      ]
+    },
+    {
+      "type": "sources",
+      "title": "Quellen",
+      "items": [
+        {
+          "label": "Bookfairy: Buch veröffentlichen, Kosten 2027 mit allen Preisen",
+          "url": "https://getbookfairy.com/de/ratgeber/buch-veroeffentlichen-kosten?utm_source=github&utm_medium=deck&utm_campaign=buch-veroeffentlichen-kosten-2027"
+        },
+        {
+          "label": "Bookfairy: Preise",
+          "url": "https://getbookfairy.com/de/preise?utm_source=github&utm_medium=deck&utm_campaign=buch-veroeffentlichen-kosten-2027"
+        },
+        {
+          "label": "BoD: Pakete und Coverdesign",
+          "url": "https://www.bod.de/"
+        },
+        {
+          "label": "Reedsy: How much does it cost to publish a book in 2026?",
+          "url": "https://reedsy.com/blog/cost-to-self-publish-a-book/"
+        },
+        {
+          "label": "MVB ISBN-Agentur: Preise",
+          "url": "https://german-isbn.de/isbn/preise-und-pakete"
+        },
+        {
+          "label": "Gesetz über die Deutsche Nationalbibliothek, § 14",
+          "url": "https://www.gesetze-im-internet.de/dnbg/__14.html"
+        }
+      ]
+    }
+  ]
+}

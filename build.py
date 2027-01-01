@@ -54,6 +54,18 @@ THEMES = {
         "soft": "#EAF2EF", "line": "#D5E3DE", "muted": "#4C6661", "paper": "#FFFFFF",
         "on_dark_muted": "#A9C4BD", "dark_card": "#14514A",
     },
+    "bookfairy": {
+        "name": "Bookfairy",
+        "site": "https://getbookfairy.com",
+        "display": "Sora", "body": "Manrope",
+        "fonts": [("Sora", "sora-latin.woff2", "400 800", LATIN),
+                  ("Sora", "sora-latin-ext.woff2", "400 800", LATIN_EXT),
+                  ("Manrope", "manrope-latin.woff2", "200 800", LATIN),
+                  ("Manrope", "manrope-latin-ext.woff2", "200 800", LATIN_EXT)],
+        "ink": "#121730", "dark": "#0E0B1F", "accent": "#6C4BC9", "accent2": "#B4A2EA",
+        "soft": "#F6F4FD", "line": "#E8E5F3", "muted": "#4B5068", "paper": "#FFFFFF",
+        "on_dark_muted": "#B8B3CC", "dark_card": "#2E2850",
+    },
     "orbita": {
         "name": "Orbita Media",
         "site": "https://orbita-media.de",
@@ -92,7 +104,7 @@ def md(text: str) -> str:
     """Escape, then allow **bold** and [label](https://url)."""
     out = html.escape(text or "", quote=False)
     out = BOLD.sub(r"<strong>\1</strong>", out)
-    return INLINE_LINK.sub(lambda m: f'<a href="{html.escape(m.group(2))}">{m.group(1)}</a>', out)
+    return INLINE_LINK.sub(lambda m: f'<a href="{m.group(2)}">{m.group(1)}</a>', out)
 
 
 def plain(text: str) -> str:
@@ -437,7 +449,7 @@ def build_hub(decks: list[dict]) -> str:
             f'<h1>{ui["hub_title"]}</h1><p class="intro">{ui["hub_lead"]}</p>'
             f'<div class="cards">{tiles}</div>'
             f'<aside class="about"><h2>Who makes these</h2><p>The presentations are written by the teams of '
-            f'<a href="https://shelfpublisher.com">Shelf Publisher</a>, <a href="https://pageseal.app">Pageseal</a> '
+            f'<a href="https://shelfpublisher.com">Shelf Publisher</a>, <a href="https://pageseal.app">Pageseal</a>, <a href="https://getbookfairy.com">Bookfairy</a> '
             f'and <a href="https://orbitamediapublishing.com">Orbita Media</a>, a book publisher in Hamburg. '
             f'Free tools: <a href="https://orbita-media.github.io/book-spine-calculator/">Book spine width calculator</a>.'
             f'</p></aside></div></body></html>')
@@ -502,6 +514,8 @@ def main() -> None:
     (DOCS / "index.html").write_text(build_hub(decks), encoding="utf-8")
     today = max(d["updated"] for d in decks) if decks else dt.date.today().isoformat()
     urls = [(BASE_URL + "/", today)] + [(f"{BASE_URL}/{d['slug']}/", d["updated"]) for d in decks]
+    # Google indexes PDFs like pages and follows their links, so list them too.
+    urls += [(f"{BASE_URL}/{d['slug']}/{d['slug']}.pdf", d["updated"]) for d in decks]
     (DOCS / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + "".join(f"  <url><loc>{u}</loc><lastmod>{m}</lastmod></url>\n" for u, m in urls) + "</urlset>\n",

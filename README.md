@@ -12,8 +12,10 @@ Each presentation answers one question in full, with the short answer on slide 1
 | E-Book-Raubkopien verhindern auf Shopify 2027 | DE | https://orbita-media.github.io/publishing-guides-2027/ebook-raubkopien-verhindern-shopify-2027/ |
 | Book publisher for creators 2027 | EN | https://orbita-media.github.io/publishing-guides-2027/book-publisher-for-creators-2027/ |
 | Influencer-Buch 2027 | DE | https://orbita-media.github.io/publishing-guides-2027/influencer-buch-2027/ |
+| How much does it cost to self-publish a book in 2027? | EN | https://orbita-media.github.io/publishing-guides-2027/how-much-does-it-cost-to-self-publish-a-book-2027/ |
+| Buch veröffentlichen: Kosten 2027 | DE | https://orbita-media.github.io/publishing-guides-2027/buch-veroeffentlichen-kosten-2027/ |
 
-Written by the teams of [Shelf Publisher](https://shelfpublisher.com/?utm_source=github&utm_medium=readme&utm_campaign=guides-2027), [Pageseal](https://pageseal.app/?utm_source=github&utm_medium=readme&utm_campaign=guides-2027) and [Orbita Media](https://orbitamediapublishing.com/?utm_source=github&utm_medium=readme&utm_campaign=guides-2027). Free tool: [book spine width calculator](https://orbita-media.github.io/book-spine-calculator/).
+Written by the teams of [Shelf Publisher](https://shelfpublisher.com/?utm_source=github&utm_medium=readme&utm_campaign=guides-2027), [Pageseal](https://pageseal.app/?utm_source=github&utm_medium=readme&utm_campaign=guides-2027), [Bookfairy](https://getbookfairy.com/?utm_source=github&utm_medium=readme&utm_campaign=guides-2027) and [Orbita Media](https://orbitamediapublishing.com/?utm_source=github&utm_medium=readme&utm_campaign=guides-2027). Free tool: [book spine width calculator](https://orbita-media.github.io/book-spine-calculator/).
 
 ## Build
 
